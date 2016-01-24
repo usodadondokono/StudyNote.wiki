@@ -20,3 +20,11 @@ permissionエラーが出る。
 macの場合、ルートの設定を事前にしておくこと
 
 そののちにbitcoindをmake installするとwarningが複数出るものの深刻なものはなくコンパイルできたっぽい
+
+## regtest mode の起動
+
+インターネッツに接続しなくても使えそうなregtestmodeを使う
+
+ここも[参照](https://bitcoin.org/en/developer-examples)
+
+まずconfファイルを作る必要あり
