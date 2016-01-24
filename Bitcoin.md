@@ -14,6 +14,9 @@ INSTALLPREFIX=/usr/local make install
 exit
 ~~~
 
+usr/localを指定しないとrootlessとかの問題？でusr以下へルートですらmkdirできないらしく
+permissionエラーが出る。
+
 macの場合、ルートの設定を事前にしておくこと
 
 そののちにbitcoindをmake installするとwarningが複数出るものの深刻なものはなくコンパイルできたっぽい
