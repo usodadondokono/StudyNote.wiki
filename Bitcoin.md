@@ -1,10 +1,19 @@
 ## Compile and Install
 
 2016/1/23時点Mac OS X
-miniunpncがhomebrewでは最新版しかインストールできない
+miniunpncがhomebrew(昔は古いバージョンをダウンロードすることもできたらしいがもう無理らしい)
+では最新版しかインストールできない
 
-最新版だとunpnDiscoverの引数が従来と変わっているらしくコンパイルエラーが発生
+miniunpncが最新版だとunpnDiscoverの引数が従来と変わっているらしくコンパイルエラーが発生
+miniunpncの古いバージョンをダウンロード(miniupnpc-1.9.tar.gz)し、手元でコンパイル＆インストール
+途中の1.9と最新版の間のものも試したがコンパイルできず。
 
-miniunpncの古いバージョンをダウンロードし、手元でコンパイル＆インストール
+~~~
+su
+INSTALLPREFIX=/usr/local make install
+exit
+~~~
 
-そののちにbitcoindをmake installするとwarningが複数出るものの深刻なものはなさそう
+macの場合、ルートの設定を事前にしておくこと
+
+そののちにbitcoindをmake installするとwarningが複数出るものの深刻なものはなくコンパイルできたっぽい
